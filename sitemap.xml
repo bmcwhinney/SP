@@ -1,9 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
     <url>
         <loc>https://www.saraposs.com/</loc>
-        <lastmod>2026-11-18</lastmod>
+        <lastmod>2026-12-02</lastmod>
+        <video:video>
+            <video:thumbnail_loc>https://www.saraposs.com/family-constellations-intro.webp</video:thumbnail_loc>
+            <video:title>Family Constellations: A Short Introduction with Sara Poss</video:title>
+            <video:description>Sara Poss explains Family Constellations in one minute, and how the work happens in group workshops and one-to-one sessions.</video:description>
+            <video:content_loc>https://www.saraposs.com/family-constellations-intro.mp4</video:content_loc>
+            <video:duration>59</video:duration>
+            <video:publication_date>2026-12-02T09:00:00+00:00</video:publication_date>
+        </video:video>
         <xhtml:link rel="alternate" hreflang="en" href="https://www.saraposs.com/"/>
         <xhtml:link rel="alternate" hreflang="de" href="https://www.saraposs.com/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://www.saraposs.com/"/>
