@@ -13,6 +13,14 @@
             <video:duration>59</video:duration>
             <video:publication_date>2026-12-02T09:00:00+00:00</video:publication_date>
         </video:video>
+        <video:video>
+            <video:thumbnail_loc>https://www.saraposs.com/family-constellations-intro.webp</video:thumbnail_loc>
+            <video:title>Familienaufstellungen: Eine kurze Einführung mit Sara Poss</video:title>
+            <video:description>Sara Poss erklärt Familienaufstellungen in einer Minute und wie die Arbeit in Gruppenworkshops und Einzelsitzungen abläuft. Deutsche Tonspur mit englischen Untertiteln.</video:description>
+            <video:content_loc>https://www.saraposs.com/family-constellations-intro-de.mp4</video:content_loc>
+            <video:duration>59</video:duration>
+            <video:publication_date>2026-12-02T17:00:00+00:00</video:publication_date>
+        </video:video>
         <xhtml:link rel="alternate" hreflang="en" href="https://www.saraposs.com/"/>
         <xhtml:link rel="alternate" hreflang="de" href="https://www.saraposs.com/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://www.saraposs.com/"/>

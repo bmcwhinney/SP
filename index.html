@@ -350,6 +350,20 @@
                 "publisher": { "@id": "https://www.saraposs.com/#organization" }
             },
             {
+                "@type": "VideoObject",
+                "@id": "https://www.saraposs.com/#intro-video-de",
+                "name": "Familienaufstellungen: Eine kurze Einführung mit Sara Poss",
+                "description": "Die UKCP-registrierte systemische Psychotherapeutin Sara Poss erklärt Familienaufstellungen in einer Minute: wie die Familie unsere erste Erfahrung von Beziehungen ist, wie Aufstellungen den Blick von einer individuellen Schwierigkeit auf das größere System erweitern und wie die Arbeit in Gruppenworkshops und Einzelsitzungen abläuft. Deutsche Tonspur mit englischen Untertiteln.",
+                "thumbnailUrl": "https://www.saraposs.com/family-constellations-intro.webp",
+                "contentUrl": "https://www.saraposs.com/family-constellations-intro-de.mp4",
+                "uploadDate": "2026-12-02T17:00:00+00:00",
+                "duration": "PT59S",
+                "inLanguage": "de",
+                "isFamilyFriendly": true,
+                "author": { "@id": "https://www.saraposs.com/#sara-poss" },
+                "publisher": { "@id": "https://www.saraposs.com/#organization" }
+            },
+            {
                 "@type": "FAQPage",
                 "@id": "https://www.saraposs.com/#faq",
                 "mainEntity": [
@@ -399,7 +413,7 @@
     <a href="#main-content" class="skip-link" data-i18n="skip_link">Skip to content</a>
     <div id="site-nav"></div>
     <script src="nav.js?v=5" defer></script>
-    <script src="lang.js?v=15" defer></script>
+    <script src="lang.js?v=16" defer></script>
 
     <main id="main-content">
         <section class="hero">
@@ -468,7 +482,7 @@
                     <p data-i18n="video_text">A short introduction from Sara: how looking at the wider family system can shed new light on a difficulty, and how this works in a group workshop or one-to-one.</p>
                 </div>
                 <div class="intro-video-frame">
-                    <video controls playsinline preload="none" poster="family-constellations-intro.webp" width="1440" height="810" title="Family Constellations: a short introduction with Sara Poss">
+                    <video controls playsinline preload="none" poster="family-constellations-intro.webp" width="1440" height="810" title="Family Constellations: a short introduction with Sara Poss" data-src-en="family-constellations-intro.mp4" data-src-de="family-constellations-intro-de.mp4">
                         <source src="family-constellations-intro.mp4" type="video/mp4">
                         <a href="family-constellations-intro.mp4">Watch the introduction to Family Constellations</a>
                     </video>
@@ -479,6 +493,23 @@
                 </div>
             </div>
         </section>
+        <script>
+            (function () {
+                var v = document.querySelector('.intro-video video');
+                if (!v) return;
+                var source = v.querySelector('source'), link = v.querySelector('a');
+                function syncVideoLanguage() {
+                    var src = document.documentElement.lang.slice(0, 2) === 'de' ? v.dataset.srcDe : v.dataset.srcEn;
+                    if (source.getAttribute('src') === src) return;
+                    v.pause();
+                    source.setAttribute('src', src);
+                    if (link) link.setAttribute('href', src);
+                    v.load();
+                }
+                new MutationObserver(syncVideoLanguage).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+                syncVideoLanguage();
+            })();
+        </script>
 
         <section class="about">
             <div class="container about-grid">
